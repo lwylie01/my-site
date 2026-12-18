@@ -59,6 +59,7 @@
   }
   header h1 span { color: var(--secondary); }
   header p { font-size: 0.8rem; color: var(--on-dark); margin-top: 0.1rem; }
+  header p.intro { font-size: 0.9rem; max-width: 62ch; margin-top: 0.45rem; line-height: 1.4; }
   header nav { display: flex; gap: 1.1rem; align-items: center; flex-wrap: wrap; }
   header nav a {
     color: var(--on-dark);
@@ -480,6 +481,7 @@
   <div>
     <h1>The <span>Hip-Hop</span> Periodic Table</h1>
     <p>datawithaplot.org · <span id="subtitle-count">—</span> Acts · Five-Dimension Lyrical Profiles</p>
+    <p class="intro">The Hip-Hop Periodic Table is a teaching module; each act is placed by era and region, colored by style, and scored on five dimensions of lyricism.</p>
   </div>
   <nav aria-label="Site">
     <a href="../index.html">← Home</a>
@@ -566,7 +568,7 @@
   <span class="conf-badge"><span class="conf-dot" style="background:var(--conf-h)"></span> High</span>
   <span class="conf-badge"><span class="conf-dot" style="background:var(--conf-m)"></span> Medium</span>
   <span class="conf-badge"><span class="conf-dot" style="background:var(--conf-l)"></span> Low</span>
-  <span style="margin-left:0.8rem; color:var(--muted); font-size:0.7rem;">Color = style · Shape = region · Icon color = confidence · Click tile for profile</span>
+  <span style="margin-left:0.8rem; color:var(--muted); font-size:0.7rem;">Color = style · Shape = region · Icon color = confidence · Number = row ID, not a rank · Bar = composite score · MD2, MD3 = symbol shared with another act · Click tile for profile</span>
 </div>
 
 <div id="stats-bar">
