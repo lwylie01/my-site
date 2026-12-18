@@ -4,6 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Hip-Hop Periodic Table · datawithaplot.org</title>
+<meta name="description" content="Lindsey E. Wylie, J.D., Ph.D.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Hip-Hop Periodic Table · datawithaplot.org">
+<meta property="og:description" content="Lindsey E. Wylie, J.D., Ph.D.">
+<meta property="og:url" content="https://datawithaplot.org/hiphop/hiphop_periodic_table.html">
+<meta property="og:image" content="https://datawithaplot.org/pics/brand/og-image.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -947,7 +954,7 @@ function populateModal(id) {
   const ageSeg = a['Birth Year'] ? ` (age ${a['Debut Year'] - a['Birth Year']})` : '';
   document.getElementById('modal-meta').innerHTML =
     `<b>${regionLabel(a)}</b> · ${a['Era']} · Debut ${a['Debut Year']}${ageSeg}<br>` +
-    `${a['Production Style']} · ${a['Label']}<br>` +
+    `Production: ${a['Production Style']} · Label: ${a['Label']}<br>` +
     `${sigSeg}Active ${a['Debut Year']}–${spanEnd}`;
   document.getElementById('modal-tags').innerHTML = `<span class="modal-tag">${a['Style']}</span><span class="modal-tag">${a['Region']}</span><span class="modal-tag">${a['Era']}</span>`;
   document.getElementById('modal-desc').textContent = a['Description'];
