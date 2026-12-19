@@ -398,7 +398,8 @@ tagList(
   tags$div(style = "padding: 1rem 0;",
     tags$h4("Dataset at a Glance", style = "color:#3C3C3C; font-weight:700;"),
     tags$hr(style = "border-color:#dddddd;"),
-    tags$p(tags$strong(n_artists), " artists across 6 eras"),
+    tags$p(tags$strong(n_artists), " solo artists across 6 eras"),
+    tags$p(style = "font-size:0.85em; color:#6A5F72; margin-top:-0.6rem;", "Groups appear only on the table."),
     tags$p(tags$strong(length(levels(artists$region))), " geographic regions"),
     tags$p(tags$strong(length(levels(artists$style))), " lyrical styles"),
     tags$hr(style = "border-color:#dddddd;"),
@@ -473,7 +474,9 @@ fig_radar |>
   layout(
     polar = list(radialaxis = list(visible = TRUE, range = c(0, 10), tickfont = list(size = 10))),
     legend = list(orientation = "h", x = 0.1, y = -0.1),
-    margin = list(t = 10, b = 10),
+    # Side and top room for the spoke labels: at laptop width "Rhyme Density"
+    # (top) and "Metaphor/Imagery" (lower right) were cut off at t/l/r = 10.
+    margin = list(t = 40, b = 10, l = 70, r = 70),
     paper_bgcolor = "rgba(0,0,0,0)",
     plot_bgcolor  = "rgba(0,0,0,0)"
   ) |>
