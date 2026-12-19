@@ -77,7 +77,7 @@ toc: false
     <p class="project-card-title">A Right That Exists on Paper: Compassionate Release</p>
     <p class="project-card-desc">
       Nearly every state and the federal system has a compassionate or medical
-      release law, and almost none of them see much use. This data story
+      release law, yet few people are released under these laws. This data story
       measures that gap from public records, reading federal sentencing data,
       fifty-state policy research, and one state's statutes as qualitative
       data that can be counted.
@@ -149,7 +149,7 @@ Work in progress is listed on the <a href="../writing/index.html#in-the-works">W
       </span>
       <div class="focus-card-body">
         <p class="focus-card-label">Tests of Measurement Validity and Reliability</p>
-        <p class="focus-card-text">Screening tools and rating scales, tested for whether they measure what they claim to, consistently.</p>
+        <p class="focus-card-text">Screening tools and rating scales, tested for validity (whether they measure what they claim to measure) and reliability (whether they do so consistently).</p>
       </div>
     </div>
 

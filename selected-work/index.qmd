@@ -209,10 +209,10 @@ for (org in unique(reports$org)) {
     esc(org), nrow(in_org), items))
 }
 reports_html <- sprintf(paste0(
-  '  <p class="pub-area-desc" style="margin-top:0;">Program evaluation is where the methods ',
-  'meet the field: process and outcome evaluations, assessment tools, and research briefs ',
-  'for courts and justice agencies, at the <a href="%s" target="_blank" rel="noopener">',
-  'National Center for State Courts</a> and before that directing research for the ',
+  '  <p class="pub-area-desc" style="margin-top:0;">Program evaluation is where I have applied these ',
+  'methods in practice, through process and outcome evaluations, assessment tools, and research briefs ',
+  'for courts and justice agencies at the <a href="%s" target="_blank" rel="noopener">',
+  'National Center for State Courts</a> and, before that, while directing research for the ',
   '<a href="%s" target="_blank" rel="noopener">Juvenile Justice Institute</a>\'s ',
   'Evidence-based Nebraska project. Most of these reports were published to agency sites ',
   'that have since moved or retired them, so titles are listed here and copies are ',
@@ -470,7 +470,7 @@ emit('<script>window.SW = ', sw_json, ';</script>\n',
 </div>
 ```
 
-## The Plot Thickens {#the-plot-thickens .section-heading data-eyebrow="01 · research areas"}
+## Research Threads {#the-plot-thickens .section-heading data-eyebrow="01 · research areas"}
 
 ```{r area-sections}
 #| results: asis
@@ -514,7 +514,7 @@ emit('<div class="container" style="max-width: 820px; margin-left: 0; padding-le
 </div>
 ```
 
-## The Paper Trail {#the-paper-trail .section-heading data-eyebrow="03 · citations"}
+## Citation Record {#the-paper-trail .section-heading data-eyebrow="03 · citations"}
 
 ```{r cite-card}
 #| results: asis

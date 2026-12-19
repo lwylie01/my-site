@@ -23,9 +23,9 @@ toc: false
 ## Warm-Ups {#short-exercises .section-heading data-eyebrow="01 · short exercises"}
 
 ::: {.section-intro}
-Each starts with a quick call about something familiar, such as a favorite
-rapper or the age at which someone becomes old, and then takes apart what went
-into it.
+Each starts with a quick judgment about something familiar, such as a
+favorite rapper or the age at which someone becomes old, and then examines
+the assumptions behind that judgment.
 :::
 
 ```{=html}
