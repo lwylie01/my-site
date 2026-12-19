@@ -44,6 +44,7 @@ format:
           #quarto-dashboard-header .navbar-subtitle,
           #quarto-dashboard-header .navbar-author { display: none; }
           #quarto-dashboard-header .navbar-title { flex-shrink: 0; white-space: nowrap; }
+          #quarto-dashboard-header .navbar-brand-container { flex-shrink: 0; min-width: max-content; max-width: none; }
           #quarto-dashboard-header .navbar-collapse { min-width: 0; }
           #quarto-dashboard-header .navbar-nav { flex-wrap: nowrap; overflow-x: auto; }
           #quarto-dashboard-header .navbar-nav .nav-link { white-space: nowrap; }
