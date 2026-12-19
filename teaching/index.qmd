@@ -38,9 +38,9 @@ into it.
     <span class="project-card-tag"><span>Exercise</span>&nbsp;· <span>Measurement</span></span>
     <p class="project-card-title">The Hip-Hop Periodic Table</p>
     <p class="project-card-desc">
-      Score a favorite rapper on gut feeling, then compare that score with a table
-      of {{< var hiphop.acts >}} hip-hop acts rated on five parts of lyricism, and see how much
-      depends on what you decided to measure.
+      Students score a favorite rapper on intuition and then compare that score
+      with a table of {{< var hiphop.acts >}} hip-hop acts rated on five dimensions of lyricism,
+      which illustrates how much a rating depends on what one decides to measure.
     </p>
     <a href="../hiphop/hiphop_periodic_table.html" class="project-card-cta">
       Explore the periodic table →
