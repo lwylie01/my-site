@@ -448,12 +448,15 @@ radar_data <- artists |>
   filter(name %in% radar_artists) |>
   select(name, rhyme, vocab, story, metaphor, concept) |>
   pivot_longer(-name, names_to = "dimension", values_to = "score") |>
+  # Two-line spoke labels: at laptop width the card is about 380px wide, and
+  # one-line "Rhyme Density" (right spoke) and "Metaphor/Imagery" (lower left)
+  # ran past the 70px side margins and were cut off.
   mutate(dimension = recode(dimension,
-    rhyme    = "Rhyme Density",
-    vocab    = "Vocab Breadth",
+    rhyme    = "Rhyme<br>Density",
+    vocab    = "Vocab<br>Breadth",
     story    = "Storytelling",
-    metaphor = "Metaphor/Imagery",
-    concept  = "Conceptual Depth"
+    metaphor = "Metaphor/<br>Imagery",
+    concept  = "Conceptual<br>Depth"
   ))
 
 fig_radar <- plot_ly(type = "scatterpolar", fill = "toself", mode = "lines+markers")
