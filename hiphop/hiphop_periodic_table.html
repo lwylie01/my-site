@@ -251,7 +251,14 @@
     width: 72px;
     height: 98px;
     border-radius: 6px;
-    background: rgba(46,26,71,0.06);
+    /* Pinned to the left edge while the grid scrolls sideways on narrow
+       screens, so a row keeps its era name after a swipe (2026-12-18). The
+       fill is the old 6% plum over cream made solid, so tiles passing
+       underneath do not show through. */
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    background: #EBE5E2;
     border: 1.5px dashed var(--accent);
     text-align: center;
     line-height: 1.2;
@@ -568,7 +575,7 @@
   <span class="conf-badge"><span class="conf-dot" style="background:var(--conf-h)"></span> High</span>
   <span class="conf-badge"><span class="conf-dot" style="background:var(--conf-m)"></span> Medium</span>
   <span class="conf-badge"><span class="conf-dot" style="background:var(--conf-l)"></span> Low</span>
-  <span style="margin-left:0.8rem; color:var(--muted); font-size:0.7rem;">Color = style · Shape = region · Icon color = confidence · Number = row ID, not a rank · Bar = composite score · MD2, MD3 = symbol shared with another act · Click tile for profile</span>
+  <span style="margin-left:0.8rem; color:var(--muted); font-size:0.78rem;">Color = style · Shape = region · Icon color = confidence · Number = row ID, not a rank · Bar = composite score · MD2, MD3 = symbol shared with another act · Tap or click a tile for its profile</span>
 </div>
 
 <div id="stats-bar">
