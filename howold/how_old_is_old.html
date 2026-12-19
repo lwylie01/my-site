@@ -291,13 +291,13 @@
     <div id="you-track"></div>
 
     <h3>What Moved the Number</h3>
-    <p>Each question swapped in a different <em>old</em>. A senior is a category.
-      Too old to drive is a body. Too old to start over is a future. When the
-      meaning changed, your number moved with it.</p>
-    <p>That move is the whole trick of measurement. A fuzzy idea cannot be counted
-      until someone picks one exact, countable version of it. The picking has a
-      name: <b>operationalization</b>. And the number you get depends on the
-      version you pick.</p>
+    <p>Each question asked about a different meaning of <em>old</em>, because a senior is a
+      social category, too old to drive concerns physical ability, and too old to start over
+      concerns the years a person has ahead. As the meaning changed, the age you chose moved with it.</p>
+    <p>This shift is the central problem of measurement. An abstract concept cannot be measured
+      until someone defines one specific, countable version of it, a step called
+      <b>operationalization</b>, and the number that results depends on the version
+      chosen.</p>
 
     <button class="btn btn-primary" id="go-law" style="margin-top:0.5rem;">Now see where the law draws them →</button>
   </section>
@@ -305,8 +305,8 @@
   <!-- ── SCREEN 2: The law's lines ───────────────────── -->
   <section class="screen" id="screen-2">
     <div class="eyebrow">The law's lines</div>
-    <div class="punch">The law has your problem, with real stakes. A statute
-      cannot say <b>"it depends."</b></div>
+    <div class="punch">The law faces the same problem with higher stakes, because a statute
+      must name an age and cannot say <b>"it depends."</b></div>
 
     <p class="lead">When a law needs <em>old</em>, someone picks a number and writes
       it down. Here are your lines next to the ones on the books.</p>
@@ -315,7 +315,7 @@
 
     <h3>Every Line Has a Job</h3>
     <p class="muted" style="font-size:0.9rem;">Tap a purple dot above, or browse the list.
-      Each number was drawn for a different purpose. None of them agree.</p>
+      Each number was drawn for a different purpose, which is why the numbers do not agree.</p>
     <div class="ll" id="law-list"></div>
 
     <h3>The Line That Is Not There</h3>
@@ -330,10 +330,10 @@
         what job?</em> Clarity is kindness: say which old you mean.</p>
     </div>
 
-    <p class="muted" style="font-size:0.9rem;">At the other end of the lifespan, one
-      line does far more work than any of these: 18.
+    <p class="muted" style="font-size:0.9rem;">At the other end of the lifespan, age 18
+      carries more legal weight than any of these lines.
       <a href="../countedwrong/index.html"><em>Maturity Gap</em></a>, a
-      companion project on this site, takes up that story.</p>
+      companion project on this site, examines that line.</p>
 
     <h3>Sources &amp; Method Notes</h3>
     <ul class="sources" id="sources"></ul>
@@ -355,7 +355,7 @@
 <script>
 // ── Data injected at build time from howold/data/howold_items.xlsx ──────────
 const PROMPTS = [{"prompt_id":"old","prompt":"Someone is old at age...","short_label":"Old","note":"Not older, not aging: old.","slider_min":30,"slider_max":100},{"prompt_id":"senior","prompt":"Someone is a senior at age...","short_label":"A senior","note":"The word on the discount sign and the center door.","slider_min":30,"slider_max":100},{"prompt_id":"drive","prompt":"Someone is too old to drive at age...","short_label":"Too old to drive","note":"Picture asking for the keys.","slider_min":30,"slider_max":100},{"prompt_id":"restart","prompt":"Someone is too old to start over at age...","short_label":"Too old to start over","note":"New career, new city, new life.","slider_min":30,"slider_max":100}];
-const LINES   = [{"age":18,"label":"Adulthood","category":"Growing Up","detail":"The age of majority in nearly every state. Childhood ends by statute, whatever the brain is doing.","source":"State age-of-majority statutes"},{"age":21,"label":"Alcohol","category":"Growing Up","detail":"States must set 21 to keep full federal highway funds. Old enough to vote, not old enough to buy a beer.","source":"National Minimum Drinking Age Act (1984)"},{"age":26,"label":"A parent's health plan","category":"Growing Up","detail":"Young adults can stay on a parent's insurance through age 25. On the 26th birthday, they age out.","source":"Affordable Care Act (2010)"},{"age":35,"label":"The presidency","category":"Work & Office","detail":"The Constitution's own age line for the top job: young enough to be a grandparent, finally old enough to be trusted with the country.","source":"U.S. Constitution, Article II"},{"age":40,"label":"Age discrimination","category":"Work & Office","detail":"Federal protection from age discrimination at work begins. In employment law, older starts at 40.","source":"Age Discrimination in Employment Act (1967)"},{"age":50,"label":"Older, behind bars","category":"Justice System","detail":"Corrections systems and researchers commonly count an incarcerated person as older at 50 or 55, because prison ages people faster than the outside world does.","source":"Corrections practice; research on aging and incarceration"},{"age":55,"label":"Senior housing","category":"Aging & Benefits","detail":"Federal law lets entire communities restrict residency to people 55 and over.","source":"Housing for Older Persons Act (1995)"},{"age":60,"label":"Aging services","category":"Aging & Benefits","detail":"Federal aging services, from meal programs to caregiver support, start at 60.","source":"Older Americans Act (1965)"},{"age":62,"label":"Early Social Security","category":"Aging & Benefits","detail":"The earliest age to claim retirement benefits, at a permanent discount for claiming early.","source":"Social Security Act"},{"age":65,"label":"Medicare","category":"Aging & Benefits","detail":"Health coverage for older Americans begins. The closest thing the law has to an official old.","source":"Social Security Amendments of 1965"},{"age":67,"label":"Full retirement","category":"Aging & Benefits","detail":"Full Social Security retirement age for everyone born in 1960 or later.","source":"Social Security Act, 1983 amendments"}];
+const LINES   = [{"age":18,"label":"Adulthood","category":"Growing Up","detail":"The age of majority in nearly every state, set by statute regardless of how far any one person has developed.","source":"State age-of-majority statutes"},{"age":21,"label":"Alcohol","category":"Growing Up","detail":"States must set 21 to keep full federal highway funds, so a person can vote at 18 but cannot purchase alcohol until 21.","source":"National Minimum Drinking Age Act (1984)"},{"age":26,"label":"A parent's health plan","category":"Growing Up","detail":"Young adults can stay on a parent's insurance through age 25. On the 26th birthday, they age out.","source":"Affordable Care Act (2010)"},{"age":35,"label":"The presidency","category":"Work & Office","detail":"The Constitution's minimum age for the presidency.","source":"U.S. Constitution, Article II"},{"age":40,"label":"Age discrimination","category":"Work & Office","detail":"Federal protection from age discrimination at work begins. In employment law, older starts at 40.","source":"Age Discrimination in Employment Act (1967)"},{"age":50,"label":"Older, behind bars","category":"Justice System","detail":"Corrections systems and researchers commonly count an incarcerated person as older at 50 or 55, because prison ages people faster than the outside world does.","source":"Corrections practice; research on aging and incarceration"},{"age":55,"label":"Senior housing","category":"Aging & Benefits","detail":"Federal law lets entire communities restrict residency to people 55 and over.","source":"Housing for Older Persons Act (1995)"},{"age":60,"label":"Aging services","category":"Aging & Benefits","detail":"Federal aging services, from meal programs to caregiver support, start at 60.","source":"Older Americans Act (1965)"},{"age":62,"label":"Early Social Security","category":"Aging & Benefits","detail":"The earliest age to claim retirement benefits, at a permanent discount for claiming early.","source":"Social Security Act"},{"age":65,"label":"Medicare","category":"Aging & Benefits","detail":"Health coverage for older Americans begins. The closest thing the law has to an official old.","source":"Social Security Amendments of 1965"},{"age":67,"label":"Full retirement","category":"Aging & Benefits","detail":"Full Social Security retirement age for everyone born in 1960 or later.","source":"Social Security Act, 1983 amendments"}];
 const SOURCES = [{"ord":1,"kind":"source","text":"Wylie, L. E., & Brank, E. M. (2025). Aging and the criminal legal system: Community services, courts, corrections, and policy. American Psychological Association."},{"ord":2,"kind":"source","text":"Brank, E. M., & Wylie, L. E. (2021). Legal responsibility among the young and the elderly. Annual Review of Law and Social Science, 17, 93-108."},{"ord":3,"kind":"note","text":"The legal lines shown are the common federal or near-universal triggers as applied in 2026. States vary at the edges: a few set the age of majority at 19 or 21, and some benefit ages phase in by birth year."},{"ord":4,"kind":"note","text":"No state sets an age when driving ends. The strictest rules are shorter renewal cycles, vision tests, or in-person renewal at older ages."},{"ord":5,"kind":"note","text":"Your answers stay in your browser. Nothing you enter is stored or sent anywhere."}];
 
 const state = { values: {}, touched: {} };
