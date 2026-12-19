@@ -22,6 +22,11 @@ format:
     # widget's 400px default, and once a wrapped title and a legend take their
     # share some plots were under 100px tall, so stacked charts get at least
     # 520px (min-height, so page 3's 900px heatmap keeps its own height).
+    # From 768px (where the navbar stops collapsing) to 991px the title block
+    # and the eight page tabs share one row: the title was squeezed to a
+    # letter or two per line and the tabs wrapped into a band about 270px
+    # tall, so the subtitle and author lines hide there and the tabs keep to
+    # one line that scrolls sideways (checked at 768px, 2026-12-18).
     include-in-header:
       text: |
         <style>
@@ -34,6 +39,14 @@ format:
             grid-template-rows: minmax(1em, max-content) !important;
             height: auto !important;
           }
+        }
+        @media (min-width: 768px) and (max-width: 991.98px) {
+          #quarto-dashboard-header .navbar-subtitle,
+          #quarto-dashboard-header .navbar-author { display: none; }
+          #quarto-dashboard-header .navbar-title { flex-shrink: 0; white-space: nowrap; }
+          #quarto-dashboard-header .navbar-collapse { min-width: 0; }
+          #quarto-dashboard-header .navbar-nav { flex-wrap: nowrap; overflow-x: auto; }
+          #quarto-dashboard-header .navbar-nav .nav-link { white-space: nowrap; }
         }
         </style>
 execute:
