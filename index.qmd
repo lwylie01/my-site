@@ -82,9 +82,7 @@ editor:
     supervised research assistants and interns: with written instructions,
     clear direction, and my final edits. Like a strong graduate student,
     Claude Code does excellent work with sufficient preparation, but I hold
-    the final judgments and products. The code behind every page is public,
-    and so are the data wherever they can be shared, because I want my work
-    to be shared, checked, and replicated.</p>
+    the final judgments and products.</p>
 
     <p><a class="bio-cta" href="selected-work/">See the plot so far: publications and CV →</a></p>
   </div>
