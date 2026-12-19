@@ -42,9 +42,9 @@ toc: false
     </div>
     <p class="essay-title">A Right That Exists on Paper: Compassionate
     Release</p>
-    <p class="essay-desc">Compassionate release is on the books in almost
-    every state and almost never used. A data story on the distance between
-    the law and its use, built entirely from public records.</p>
+    <p class="essay-desc">Almost every state has a compassionate release
+    law, yet these laws are rarely used. I built this data story on the
+    distance between the law and its use entirely from public records.</p>
     <span class="essay-go">Read the data story →</span>
   </a>
 
@@ -69,35 +69,36 @@ toc: false
     <li>
       <span class="essay-tag">Data Storytelling</span>
       <p class="essay-title">What Hip-Hop Taught Me About Construct Validity</p>
-      <p class="essay-desc">Try to score something people argue about, like rap
-      lyricism, and every flaw in your workplace metrics becomes easy to
-      see.</p>
+      <p class="essay-desc">Scoring a subject on which people already disagree,
+      such as rap lyricism, makes the measurement decisions behind workplace
+      metrics easier to examine.</p>
       <p class="essay-companion"><a href="../hiphop/hiphop_periodic_table.html"><span class="essay-companion-label">Companion exercise:</span>
       <span class="essay-companion-name">The Hip-Hop Periodic Table →</span></a></p>
     </li>
     <li>
       <span class="essay-tag">Metrics · Policy</span>
       <p class="essay-title">When the Metric Becomes the Policy</p>
-      <p class="essay-desc">How measurement choices quietly become legal
-      and organizational ones, and why that matters for anyone who builds
+      <p class="essay-desc">How measurement choices come to operate as legal
+      and organizational decisions before anyone has reviewed them as such, and why that matters for anyone who builds
       or uses performance measures.</p>
     </li>
     <li>
       <span class="essay-tag">Aging · Measurement</span>
       <p class="essay-title">How Old Is Old? Where the Law Draws the Line on Age</p>
-      <p class="essay-desc">The legal system pins hard numbers (18, 50, 65)
-      onto a boundary that the science of human development never draws. A
-      short piece on turning a fuzzy category into an exact number.</p>
+      <p class="essay-desc">The legal system sets exact ages (18, 50, 65) for
+      a boundary that research on human development does not place at any
+      single age. In this short piece, I examine what happens when a
+      continuous category becomes an exact number.</p>
       <p class="essay-companion"><a href="../howold/how_old_is_old.html"><span class="essay-companion-label">Companion exercise:</span>
       <span class="essay-companion-name">How Old Is Old? →</span></a></p>
     </li>
     <li>
       <span class="essay-tag">Prediction · Risk</span>
       <p class="essay-title">Trust the Checklist: What Simple Rules Get Right</p>
-      <p class="essay-desc">Decades of research find that simple statistical
-      rules match or beat expert judgment most of the time, in pretrial risk,
-      clinical practice, and elsewhere. Why we keep trusting our gut anyway,
-      and what that costs.</p>
+      <p class="essay-desc">Decades of research indicate that simple statistical
+      rules match or exceed expert judgment in most comparisons, in pretrial risk,
+      clinical practice, and elsewhere. I examine why people continue to rely
+      on intuition and what that reliance costs.</p>
       <p class="essay-companion"><a href="../gut/trust_your_gut.html"><span class="essay-companion-label">Companion exercise:</span>
       <span class="essay-companion-name">Who Comes Back to Court? →</span></a></p>
     </li>

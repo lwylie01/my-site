@@ -99,7 +99,7 @@ toc: false
       <div>
         <div class="story-el-letter" aria-hidden="true">O</div>
         <p class="story-el-name">Observations</p>
-        <p class="story-el-intro">What the data show, where they came from, and what could have bent them.</p>
+        <p class="story-el-intro">What the data show, where they came from, and what could have biased them.</p>
       </div>
       <div>
         <div class="story-el-letter" aria-hidden="true">R</div>

@@ -372,7 +372,7 @@ are dying, seriously ill, or old enough that the risk they once posed has
 passed. The names and tests vary, but the premise is shared: a sentence
 can outlive its purpose, and the law should have a way to say so.
 
-Almost none of these laws see much use. This page measures the distance
+However, few people are released under these laws. This page measures the distance
 between the right on paper and the right in practice, and it does so
 entirely from public records.
 
@@ -500,9 +500,9 @@ Source: Holland, Prost, Hoffmann, and Dickinson (2020), <em>OMEGA</em>
 <p class="chart-card-note">The picture has since shifted. Illinois passed
 the Joe Coleman Medical Release Act in 2021, effective at the start of
 2022. Nebraska, where medical parole for terminal illness or permanent
-incapacity has existed since 2005, added geriatric parole in 2023. That
-is the trouble with a decade-old map: it is the best one that exists, and
-it is already wrong.</p>
+incapacity has existed since 2005, added geriatric parole in 2023. As
+such, the 2016 coding remains the most complete fifty-state review
+available, but it no longer describes current law in every state.</p>
 <p class="chart-card-note"><strong>Why this chart:</strong> a lollipop
 rather than a bar, because the quantity is a count of states and the bar
 area would add ink without adding information. The one category that is an
@@ -514,8 +514,8 @@ visible before the labels are read.</p>
 
 ::: {.chart-card}
 <p class="chart-card-tag">Exhibit 02 · Icon Array</p>
-<p class="chart-card-lede">Having a policy is one thing; qualifying under
-it is another. Across the forty-six states with a policy, what did the
+<p class="chart-card-lede">While a policy creates a path to release, it
+also sets conditions for qualifying. Across the forty-six states with a policy, what did the
 policies require?</p>
 ```{r chart-requirements}
 #| fig-height: 3.9
@@ -691,7 +691,7 @@ p_fun <- ggplot(fun, aes(x = value, y = category_f)) +
             size = 3.4, color = "#3C3C3C") +
   scale_x_continuous(limits = c(0, 7600), labels = comma) +
   labs(
-    title = "Of everyone eligible, one in seven got out",
+    title = "Of everyone eligible, one in seven was released",
     subtitle = "State compassionate release, 2013 to 2015, among states that reported each stage",
     x = "People", y = NULL
   ) +
@@ -714,13 +714,14 @@ that no one can compare. The shading deepens as the pool narrows, the same
 part-in-whole grammar the federal chart below uses.</p>
 :::
 
-## Does Anyone Have to Count? {.section-heading}
+## Which States Track Compassionate Release {.section-heading}
 
 ::: {.chart-card}
 <p class="chart-card-tag">Exhibit 06 · Stat Tiles</p>
 <p class="chart-card-lede">Every number in the section above depends on a
-state having written something down. Most of the work of finding out
-whether a law functions is finding out whether anyone kept the record.</p>
+state recording it. As such, assessing whether a law operates as intended
+depends first on whether states keep records of eligibility,
+applications, and releases.</p>
 <div style="display:flex; flex-wrap:wrap; gap:0.75rem; margin:0.4rem 0 1rem;">
 <div style="flex:1 1 150px; min-width:150px; text-align:center; padding:0.95rem 0.5rem; background:#FDFBF7; border-radius:8px;">
 <div style="font-size:1.8rem; font-weight:700; color:#2E1A47;">`r tracking$value[1]` of 49</div>
@@ -745,9 +746,10 @@ responded to a public records request. The notification figure is from
 Holland et al. (2020), <em>OMEGA</em> 81(4), p. 616: only Alabama and New
 Mexico required that people in their custody be informed that the policy
 existed.</p>
-<p class="chart-card-note">Those two findings travel together: a policy
-nobody is told about, tracked by nobody, will look underused whether or
-not anyone would have used it.</p>
+<p class="chart-card-note">Taken together, these two findings limit
+interpretation; when incarcerated people are not told a policy exists and
+states do not record its use, the data cannot distinguish limited use
+from limited need.</p>
 <p class="chart-card-note"><strong>Why this chart:</strong> tiles, because
 four numbers with different denominators cannot share an axis, and forcing
 them onto one would invent a comparison the data does not support. The
@@ -759,9 +761,9 @@ last.</p>
 
 ::: {.chart-card}
 <p class="chart-card-tag">Exhibit 07 · Part-in-Whole Bars</p>
-<p class="chart-card-lede">Federal law runs on a different track: since
-2018 people can file their own motions, and a judge rather than a prison
-official decides. Here are four and a half years of that docket, month by
+<p class="chart-card-lede">Federal law follows a different process; since
+2018, people can file their own motions, and a judge, not a prison
+official, decides. Here are four and a half years of that docket, month by
 month.</p>
 ```{r chart-federal-monthly}
 #| fig-height: 3.6
@@ -833,7 +835,7 @@ p_rt <- ggplot(rt, aes(x = share, y = theme_f, fill = outcome_f)) +
   scale_x_continuous(breaks = seq(0, 0.4, 0.2), limits = c(0, 0.47),
                      labels = function(x) 100 * x) +
   labs(
-    title = "Sentence length wins release more often than illness does",
+    title = "Among granted motions, sentence length is cited more often than illness",
     subtitle = "Themes among reasons cited by federal courts, fiscal year 2025",
     x = "Percent of reasons", y = NULL
   ) +
@@ -854,10 +856,10 @@ discretionary weighing rather than a finding about health. Courts may cite
 several reasons per case: 631 reasons across 394 granted cases, and 5,067
 across 2,401 denied. Source: U.S. Sentencing Commission, Compassionate
 Release Data Report, Fiscal Year 2025, tables 10 and 11.</p>
-<p class="chart-card-note">One procedural line is worth reading on its
-own. Failure to exhaust administrative remedies was cited 447 times, which
-is a paperwork step rather than a judgment about whether release was
-warranted.</p>
+<p class="chart-card-note">One procedural reason warrants separate attention.
+Failure to exhaust administrative remedies was cited 447 times; exhaustion
+is a procedural prerequisite to filing, not a judgment about whether
+release was warranted.</p>
 <p class="chart-card-note"><strong>Why this chart:</strong> small multiples
 sharing one x scale, so grants and denials are read side by side without
 either being subtracted from the other. They are not complements: a case
@@ -967,9 +969,9 @@ Wisconsin Court System forms CR-254 through CR-256, DAI Policy 302.00.13
 (reissued effective June 22, 2026), and 2023 Wis. Act 230 on victim
 statements. Today all four layers operate together and the sentencing
 court makes the final call.</p>
-<p class="chart-card-note">Notice the 2011 entry. A release mechanism does
-not only get built; it gets narrowed, and a chart that recorded only
-expansions would have shown a straight line up.</p>
+<p class="chart-card-note">The 2011 entry narrowed the mechanism, which
+illustrates that release laws contract as well as expand; a chart
+recording only expansions would have omitted that change.</p>
 <p class="chart-card-note"><strong>Why this chart:</strong> a timeline set
 vertically, events alternating sides of the spine, because these labels
 are phrases and phrases need horizontal room; along a horizontal axis each
@@ -1003,7 +1005,8 @@ which is why a law that exists so widely operates so rarely.
 The records cannot answer it because the deciding happens before anything
 gets written down. A prison official weighs whether to forward a petition.
 A physician decides how confidently to put a prognosis in writing. A board
-or a judge weighs a small, quiet benefit against a rare, loud risk. Those
+or a judge weighs the benefit to one person against a rare but highly
+visible public safety risk. Those
 are judgments made under uncertainty, and the file records the outcome, not
 the reasoning that produced it.
 
@@ -1015,8 +1018,8 @@ answered before claiming to know why these laws sit unused:
   their laws for the condition instead: medical or geriatric parole,
   medical release, conditional medical release. New Jersey went the other
   way and made compassionate release the statutory title in 2020, and
-  Utah's parole board uses the same name. The words carry different
-  promises: mercy in one, clinical necessity in the other.
+  Utah's parole board uses the same name. The two naming conventions
+  frame release differently, one as mercy and the other as clinical necessity.
 - Does telling people the policy exists change the number who apply? Two
   states required it as of 2016, which is close enough to a natural
   experiment to be worth running.
@@ -1035,10 +1038,10 @@ different periods under different law. And it does not report a denial
 rate, because the published sources cannot support one: people leave these
 processes by dying and by withdrawing, not only by being refused.
 
-The state layer is the weak link, and it is weak in a specific way: the
-policy coding and the statute coding are the best fifty-state reviews
-anyone has published, and both describe a world that has kept moving since
-2016. Re-coding from current statutes is the next piece of work.
+The state data carry the largest limitation, and the limitation is
+specific; the policy coding and the statute coding are the most complete
+fifty-state reviews published, and both describe law as of 2016, which
+has changed since. Re-coding from current statutes is the next piece of work.
 
 <p style="margin-top:2.2rem; font-size:0.95rem;">
 Related on this site:

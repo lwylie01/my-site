@@ -1,7 +1,7 @@
 ---
 title: ""
 pagetitle: "Data with a Plot"
-description: "Adult at 18. Senior at 65. Every bright line misses the ones in between. I tell their stories with data."
+description: "Legal bright lines, such as adulthood at 18 and senior status at 65, do not fit every person, and I use data to tell the stories of the people between them."
 page-layout: full
 toc: false
 image: /pics/brand/og-image.png
@@ -36,9 +36,11 @@ editor:
       </svg>
       <p class="hero-tagline">Lindsey E. Wylie, J.D., Ph.D.</p>
       <p class="hero-intro">
-        Adult at 18. Senior at 65. High risk, moderate, or low. The law
-        treats these bright lines like laws of nature. Every line misses the
-        ones in between. I tell their stories with data.
+        The law sets bright lines, such as adulthood at 18, senior status at
+        65, and high, moderate, or low risk, because courts need rules they can
+        apply consistently; however, people develop along a continuum that no
+        single line captures. I use data to tell the stories of the people
+        between those lines.
       </p>
     </div>
   </div>
@@ -69,8 +71,8 @@ editor:
 
     <p>I built Data with a Plot to develop my skills in a place where I could
     publish directly to the web, and because I loved the name too much to let
-    anyone else have it. It has become the place where I bring data to life
-    in a way I could only imagine before: data stories that follow a finding
+    anyone else have it. It has become the place where I present data in
+    forms I could not publish before, including data stories that follow a finding
     from the numbers to the people behind them, teaching exercises that let
     you test your own judgment against the evidence, and planning tools that
     help colleagues choose an evaluation, a display, or a format for their
@@ -127,10 +129,9 @@ editor:
     <span class="project-card-tag">Data Storytelling</span>
     <p class="project-card-title"><a href="countedwrong/index.html">Maturity Gap: A Line at 18</a></p>
     <p class="project-card-desc">
-      Young adults, the legal system, and the data between them: federal
-      arrest, prison, and recidivism numbers, then a study that measured the
-      same 1,354 people growing up, with a note under every figure on why
-      that chart form got the job.
+      Federal arrest, prison, and recidivism data on young adults, followed by
+      a study that measured the same 1,354 people as they grew up, with a note
+      under every figure explaining why I chose that chart form.
     </p>
   </div>
 </div>
@@ -140,5 +141,5 @@ editor:
 Built with [Quarto](https://quarto.org) · Hosted on [GitHub
 Pages](https://pages.github.com)
 
-<span style="display:block; margin-top:0.5rem; font-size:0.8rem; color:#6A5F72; font-style:italic;">n = 1 website. Results may not generalize.</span>
+<span style="display:block; margin-top:0.5rem; font-size:0.8rem; color:#6A5F72; font-style:italic;">This website is a sample of one, so its results may not generalize.</span>
 :::

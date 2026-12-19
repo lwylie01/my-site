@@ -8,7 +8,10 @@ Voice rule (site-wide, July 2026): plain voice, **no em dashes** (use colons or
 commas), no ten-dollar words. Callout titles use colons ("Teaching Prompt:
 Construct Validity"). Headings are title case sitewide ("How I Teach", "The
 Eight Styles"); statistical n and vs. stay lowercase. Hero and section intros
-run short and punchy (the homepage hero is fragments plus two sentences; the
+stay short but are written in full sentences (the homepage hero was rewritten
+from fragments into full sentences in the 2026-12-18 voice sweep, so the old
+tagline "I tell their stories with data" now survives only on the link-preview
+image, pics/brand/og-image-source.html, and the swag shirt of that name; the
 How I Teach section is two sentences). "Clarity is kindness" is the site's
 working premise (codebook intro). The narrative register (maintainer, 2026-12-18, replacing the
 2026-07-21 rule "academic practical with subtle one-liners" after she found

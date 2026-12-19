@@ -235,13 +235,14 @@ section.level2 > p, main.content > p { font-size: 0.95rem; }
 </style>
 ```
 
-An adult at 18. A number that changes everything: which court hears the
-case, which facility takes custody, whether a record follows case
-closure. The line is exact, but the people crossing it are not. And it
-wasn't drawn because 18-year-olds present any noted difference; the age
-of majority is a legal definition, not a biological one.
+At 18, the law treats a young person as an adult, and that age
+determines which court hears the case, which facility takes custody, and
+whether a record follows case closure. While the legal line is exact,
+development among the people who cross it is not; the age of majority is
+a legal definition, not a biological one, and it was not set at 18
+because research documented a developmental difference at that age.
 
-The line at 18, as it turns out, is younger than it looks. For most of
+The age of 18 has served as the legal line for a shorter time than many people assume. For most of
 American history the age of majority sat at 21, inherited from English
 common law; twenty-one is also the age the Fourteenth Amendment wrote
 into its voting provisions. Following the war drafts of WWII and
@@ -252,10 +253,10 @@ amendment before or since, and most states soon lowered their age of
 majority to match.
 
 Each section below asks one question about young adults in the legal
-system and answers it with a chart picked for that job. Most of us pick
-charts the way we pick fonts, by habit. So each figure carries a short
-note on why its form won. The argument reads fine without the notes. The
-habit may not survive them.
+system and answers it with a chart picked for that job. Because chart
+forms are often chosen by habit, I added a short note under each figure
+explaining why I chose its form; the argument does not depend on the
+notes, but the notes show the reasoning behind each design choice.
 
 ## The Frame {.section-heading}
 
@@ -272,8 +273,9 @@ Initiative and the Bureau of Justice Statistics; developmental framework
 from the Emerging Adult Justice Project and the Annie E. Casey
 Foundation.</p>
 <p class="chart-card-note"><strong>Why this chart:</strong> a diagram, not
-a data chart, because its job is to hold two ideas in one picture, not to
-measure them. Everything after this point is measured.</p>
+a data chart, because its purpose is to place two ideas in one picture,
+not to measure them; every chart after this one is drawn from measured
+data.</p>
 :::
 
 ## The Real Curve {.section-heading}
@@ -324,8 +326,9 @@ gives. Source: Bureau of Justice Statistics, Arrest in the United States,
 1990-2010 (NCJ 239423), figure 12 data.</p>
 <p class="chart-card-note"><strong>Why this chart:</strong> a line chart,
 because the question is shape, and one emphasized line with gray context
-years shows the shape holding still while the level drops. Three equal
-lines would read as spaghetti, and spaghetti has no protagonist.</p>
+years shows the shape holding still while the level drops. Three equally
+weighted lines would compete for attention, and no single year would
+carry the comparison.</p>
 :::
 
 ## Everywhere in the System {.section-heading}
@@ -393,7 +396,7 @@ areas. The dotted line makes the population share the ruler everything
 else is measured against.</p>
 :::
 
-## The Revolving Door {.section-heading}
+## Rearrest After Release {.section-heading}
 
 ::: {.chart-card}
 <p class="chart-card-lede">Who comes back? Follow everyone released from
@@ -479,8 +482,9 @@ interview waves over seven years.</p>
 </div>
 </div>
 <p class="chart-card-note"><strong>Why this chart:</strong> no chart at
-all. A chart needs a comparison to earn its ink, and these four numbers
-are context, not contest. Set them large and let them stand.</p>
+all. A chart is useful when it supports a comparison, and these four numbers
+describe the study without comparing anything, so I set them large as
+plain figures.</p>
 :::
 
 Maturity here means the Psychosocial Maturity Inventory, PSMI for short:
@@ -491,9 +495,9 @@ in this data it runs through age 24.
 ::: {.callout-warning title="Who Is in These Numbers"}
 Everyone here was enrolled after a serious offense, in the juvenile and
 adult systems of two large metro areas (Philadelphia and Phoenix). This
-is not a portrait of all young people; it is the group the justice system
-actually handles, which is exactly where the line at 18 does its heaviest
-work.
+does not represent all young people; it represents young people whose
+cases the juvenile and adult systems handle, which is the population for
+whom the line at 18 has the most direct consequences.
 :::
 
 ## The Curve That Keeps Climbing {.section-heading}
@@ -535,8 +539,8 @@ ggplotly_titled(p_curve, tooltip = "text") |> clear_bg()
 ```
 <p class="chart-card-note">The mean climbs from 3.01 at 14 to 3.15 at 18
 to 3.35 at 24, still rising at the edge of the data. Sixty percent of the
-observed climb lands on the adult side of the line. For once, maturation
-is not a threat to validity. It is the finding.</p>
+observed climb lands on the adult side of the line. Maturation, usually a
+threat to internal validity, is the outcome measured here.</p>
 <p class="chart-card-note"><strong>Why this chart:</strong> a line with a
 band, because the question is trend and the band keeps the trend honest:
 it shows individual spread, not a confidence interval, and the note says
@@ -548,9 +552,9 @@ open.</p>
 ## Four Measures, One Shape {.section-heading}
 
 ::: {.chart-card}
-<p class="chart-card-lede">Do the subscales tell different stories?
-Almost: identity barely moves before 18, then does most of its growing
-after, but nothing flattens at the line.</p>
+<p class="chart-card-lede">Do the subscales follow different patterns?
+They differ in timing; identity changes little before 18 and shows most
+of its growth after, but none of the four measures levels off at 18.</p>
 ```{r chart-four-measures}
 #| fig-height: 5.6
 #| out-width: "100%"
@@ -613,8 +617,8 @@ p_caps <- ggplot(cap3, aes(x = age, y = mean)) +
              labeller = as_labeller(function(x) sub(" of ", "<br>of ", x, fixed = TRUE))) +
   scale_x_continuous(breaks = c(14, 18, 24)) +
   labs(
-    title = "Every capacity keeps arriving after the line",
-    subtitle = "Mean score at ages 14, 18, and 24; each panel wears its own scale",
+    title = "Every capacity continues to develop after 18",
+    subtitle = "Mean score at ages 14, 18, and 24; each panel uses its own scale",
     x = "Age at interview",
     y = "Mean score"
   ) +
@@ -637,8 +641,8 @@ the data cannot support.</p>
 ## The Spread Inside Every Age {.section-heading}
 
 ::: {.chart-card}
-<p class="chart-card-lede">Means are tidy; people are not. Drop the
-averaging: each column is an age, and each cell shows the share of that
+<p class="chart-card-lede">Because a mean conceals variation among
+people, this chart shows the full distribution; each column is an age, and each cell shows the share of that
 age's interviews landing in one half-point score bin.</p>
 ```{r chart-heatmap}
 #| fig-height: 4.6
@@ -727,8 +731,9 @@ outnumbered more than six to one, so their line runs noisier, and their
 age-24 cell fell below the ten-interview floor and is suppressed.</p>
 <p class="chart-card-note"><strong>Why this chart:</strong> two lines in
 one panel, because here the comparison is the question and both series
-share one scale. One line took a band, a pair shares a frame, and four
-went to panels: the series count picks the form.</p>
+share one scale. Across this page, I gave a single series a band, put two
+series in one panel, and split four series into panels, so the number of
+series determined the form.</p>
 :::
 
 ## One Cohort, Crossing {.section-heading}
@@ -856,25 +861,26 @@ here was enrolled after an offense). The recall window lengthens at month
 anything, understated.</p>
 <p class="chart-card-note"><strong>Why this chart:</strong> two stacked
 panels sharing one age axis, because a share and a 1-to-4 score do not
-belong on one axis. The tempting alternative, a dual-axis chart, lets the
-designer engineer any crossing point they like by stretching either
-scale. Two panels make the same comparison without the sleight of
-hand.</p>
+belong on one axis. A dual-axis chart, the common alternative, allows
+the designer to place the crossing point anywhere by rescaling either
+axis; two panels support the same comparison without that
+distortion.</p>
 :::
 
 ## What the Charts Add Up To {.section-heading}
 
 None of this says 18 is meaningless. Courts, custody, and records have to
-draw lines somewhere, and this data cannot say where. What it says is
-narrower and harder to ignore: the system's busiest years are exactly the
-years the capacities are still arriving. The average person in this
+draw lines somewhere, and this data cannot say where. What the data does
+indicate is narrower; the ages at which young people have the most
+contact with the legal system are the ages at which these capacities are
+still developing. The average person in this
 cohort did most of their measured growing after the law stopped calling
 them a child, and the gap between any two people of the same age was
 wider than the gap the line is supposed to mark.
 
-A line someone drew, treated as a fact of nature, will count some people
-wrong. [How Old Is Old?](../howold/how_old_is_old.html), this site's
-companion piece, walks the same problem at the other end of the lifespan.
+When a legal age line is treated as a developmental fact, it will
+misclassify some people. [How Old Is Old?](../howold/how_old_is_old.html), this site's
+companion piece, examines the same problem at the other end of the lifespan.
 
 One note for fellow practitioners. The page's form follows the knowledge
 translation literature, where storytelling is not decoration but delivery
