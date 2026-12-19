@@ -171,7 +171,8 @@ module's core discussion prompts.
   construct itself (Rakim makes rhyme density mean innovation and internal
   complexity rather than speed). The scoring ladders below extend the same
   idea down the scale: named rungs at 8, 6, and 4, and a defined floor.
-  The judgment does not disappear. It moves to one visible place.
+  The anchors do not remove judgment; instead, they place it in one
+  documented decision, the choice of anchor for each dimension.
 - **Confidence flag:** every act carries an H/M/L rating of how much to trust
   its scores, based on the depth of its critical record (rubric below).
 
@@ -254,9 +255,10 @@ Two scope rules are worth calling out:
 ## The Eight Styles
 
 Style is one value per act: the dominant mode of the act's defining run,
-judged from critical descriptions of the catalog. The axis separating the two
-left-field categories is where the strangeness lives: in the words, it is
-Abstract; in the sound or form, it is Experimental. Each definition names an
+judged from critical descriptions of the catalog. The two left-field
+categories are separated by where an act departs from convention: a departure
+in the lyrics is coded Abstract, and a departure in sound or form is coded
+Experimental. Each definition names an
 anchor act, the same way the five constructs anchor their scales.
 
 ::: {.stack}

@@ -524,7 +524,7 @@ ggplotly_titled(p_scatter, tooltip = "text") |>
 ## Row {height="15%"}
 
 ::: {.callout-warning title="Teaching Prompt: Sampling Decisions and Bias"}
-**Every dataset has a frame, and every frame has a gap.** This dataset over-represents critically acclaimed artists, the East Coast (NYC especially), the Golden Age, and men. Those are documented choices. What datasets do you use at work where nobody wrote the frame down? Who is missing?
+**Every dataset is drawn from a sampling frame, and every frame leaves some cases out.** This dataset over-represents critically acclaimed artists, the East Coast (NYC especially), the Golden Age, and men. These are documented choices; however, many datasets used in practice never document their frame. Which datasets in your work lack a written sampling frame, and who is missing from them?
 :::
 
 ## Row {height="45%"}
@@ -815,7 +815,7 @@ ggplotly_titled(p_top20, tooltip = "text") |>
 ## Row {height="15%"}
 
 ::: {.callout-important title="Teaching Prompt: Communicating Uncertainty"}
-**Most dashboards show you the number. This one shows you how much to trust it.** The confidence flag almost never shows up in stakeholder reporting, but it should. Where in your organization's reporting does uncertainty get hidden? What decisions are being made on L-confidence data presented as H-confidence?
+**Most dashboards report a score without indicating how much confidence it deserves; this one reports both.** Confidence ratings rarely appear in stakeholder reporting, although decisions often rest on estimates of uneven quality. Where in your organization's reporting does uncertainty get hidden? What decisions are being made on L-confidence data presented as H-confidence?
 :::
 
 ## Row {height="45%"}
@@ -930,7 +930,7 @@ reactable(
 ## Row {height="15%"}
 
 ::: {.callout-tip title="Teaching Prompt: The Same Data, Different Stories"}
-**Every visualization choice is an argument.** The four charts below show the same data (composite scores by era) drawn four different ways. Each one highlights something and hides something else. Which is most honest? Which is most persuasive? Are those the same chart?
+**Each visualization choice emphasizes some features of the data and obscures others.** The four charts below show the same data (composite scores by era) drawn four different ways. Each one highlights something and hides something else. Which is most honest? Which is most persuasive? Are those the same chart?
 :::
 
 ## Row {height="85%"}
@@ -1037,7 +1037,7 @@ ggplotly_titled(p_scatter_n, tooltip = "text") |>
 ## Row
 
 ::: {.callout-tip title="Teaching Prompt: The Cost of a Channel"}
-**Every encoding channel is a tax on the reader.** Position, color, panels, size: each added variable buys information and costs attention. The first four charts ask one question (do vocabulary and rhyme craft travel together?) and add one variable at a time. Somewhere along the way the chart stops earning its ink. Decide where, then look at the last two charts, which spend the same budget differently. One scope note: Jazz-Rap does not appear on this page, because all four Jazz-Rap acts are groups and this dashboard charts solo acts.
+**Each encoding channel (position, color, panels, size) adds information but also demands attention from the audience.** The first four charts ask one question (do vocabulary and rhyme craft travel together?) and add one variable at a time. Decide at which point an added variable costs more attention than the information it provides, then look at the last two charts, which spend the same budget differently. One scope note: Jazz-Rap does not appear on this page, because all four Jazz-Rap acts are groups and this dashboard charts solo acts.
 :::
 
 ## Row
@@ -1104,7 +1104,7 @@ p_four <- artists |>
   facet_wrap(~era, nrow = 2) +
   labs(
     title = "3: Add panels (era)",
-    subtitle = "Facets scale where hues cannot: same axes, six populations, colors as in chart 2. Watch the cloud migrate",
+    subtitle = "Facets scale where hues cannot, because each panel keeps the same axes for one of six eras (colors as in chart 2); the cluster shifts across eras",
     x = "Rhyme Density (1–10)", y = "Vocab Breadth (1–10)", color = NULL
   ) +
   theme_hiphop() +
@@ -1114,7 +1114,7 @@ ggplotly_titled(p_four, tooltip = "text") |>
   layout(paper_bgcolor = "rgba(0,0,0,0)", plot_bgcolor = "rgba(0,0,0,0)")
 ```
 
-### 4 · Five: The Kitchen Sink {width="45%"}
+### 4 · Five: Every Channel in Use {width="45%"}
 
 ```{r ladder-five}
 p_five <- artists |>
@@ -1128,7 +1128,7 @@ p_five <- artists |>
   facet_wrap(~era, nrow = 2) +
   labs(
     title = "4: Add size (career length)",
-    subtitle = "Five variables, every channel spent, and the chart stops earning its ink. Which one would you drop?",
+    subtitle = "With five variables, every channel is in use; which variable would you remove first?",
     x = "Rhyme Density (1–10)", y = "Vocab Breadth (1–10)", color = NULL
   ) +
   theme_hiphop() +
@@ -1163,8 +1163,8 @@ p_canon <- canon |>
   scale_color_gradient(low = "#e7dbe7", high = "#4a2d4b",
                        name = "Mean composite") +
   labs(
-    title = "The canon map: four variables, spent well",
-    subtitle = "Size = number of solo acts; color = mean composite. Style and era ride on position, so no channel is overloaded",
+    title = "The canon map: four variables, each on its own channel",
+    subtitle = "Size = number of solo acts; color = mean composite. Style and era are carried by position, so no single channel is overloaded",
     x = NULL, y = NULL
   ) +
   scale_x_discrete(labels = two_line) +
@@ -1243,7 +1243,7 @@ p_career <- career_data |>
   scale_color_manual(values = era_pal) +
   labs(
     title = "Career length vs. composite score",
-    subtitle = "Length = debut through last active year (or present). Does longevity buy critical standing?",
+    subtitle = "Length = debut through last active year (or present). Is career length associated with critical standing?",
     x = "Career length (years)", y = "Composite score", color = "Era"
   ) +
   theme_hiphop() +

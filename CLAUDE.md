@@ -10,18 +10,21 @@ Construct Validity"). Headings are title case sitewide ("How I Teach", "The
 Eight Styles"); statistical n and vs. stay lowercase. Hero and section intros
 run short and punchy (the homepage hero is fragments plus two sentences; the
 How I Teach section is two sentences). "Clarity is kindness" is the site's
-working premise (codebook intro). The narrative register, maintainer-stated
-2026-07-21: **academic practical with subtle one-liners**. In narrative prose
-that means full sentences joined with conjunctions or semicolons, not staccato
-fragments (the homepage hero keeps its fragments) and not oracular
-pronouncements; method detail belongs in the prose ("which is what the FBI
-data gives"); dry lines are rationed per page, not per section: a few per
-page, spaced out, each at the end of a note, because one after every section
-reads robotic (maintainer, 2026-08-15, tightening the old one-per-section
-cap; "spaghetti has no protagonist" is the benchmark, and why-this-chart
-craft notes may keep their flourishes); first person wherever the
-maintainer made the call; field-literate winks welcome. Maturity Gap's
-narration is the calibration standard; the compassionate release page was
+working premise (codebook intro). The narrative register (maintainer, 2026-12-18, replacing the
+2026-07-21 rule "academic practical with subtle one-liners" after she found
+the Hip-Hop homepage card did not read in her voice) is her own voice, as the
+lindsey-voice profile describes it: formal but practical and academic, full
+sentences joined with conjunctions or semicolons, herself as the actor ("I
+built"), the mechanism named in place of an evaluative adjective or figure of
+speech, and method detail in the prose ("which is what the FBI data gives").
+Write no aphorisms or bolded maxims, no metaphors or idioms ("a tax on the
+reader", "earning its ink", "the kitchen sink"), no short sentences set up for
+a reveal, no colon-then-reveal, and no casual verbs ("buy", "ride on",
+"bend"). Do not add new dry one-liners; lines already on other pages are
+audited at her ask, page by page (the Hip-Hop cards, dashboard and codebook
+were swept 2026-12-18, every rewrite maintainer-approved). First person
+wherever the maintainer made the call. History, under the old
+rule: Maturity Gap's narration was the calibration standard; the compassionate release page was
 swept to this register 2026-07-21 and audited to the tightened ration
 2026-08-15 (its dry closers are now exhibits 01 and 06 plus the craft-note
 flourishes). **Humor never at a legal system's expense** (maintainer,
@@ -1378,7 +1381,9 @@ that the whole group is imaginary.
   readxl) were dropped here too, matching Teaching; the topic chips stay. The
   Hip-Hop card's jargon sentence became "Built to teach what goes into a score
   and what can quietly bend it, using a subject people genuinely argue about"
-  (her pick), and its chips are Interactive plus Measurement.
+  (her pick then; replaced 2026-12-18 in the voice sweep by "I built it to teach
+  how construct definition, sampling decisions, and evidence quality shape a
+  composite score..."), and its chips are Interactive plus Measurement.
   No coming-soon project card remains: "A Right That Exists on Paper"
   (`compassionaterelease/`, bullet below) shipped 2026-07-19 (#74) and retired
   the last one, so `projects/index.qmd` has three live cards (the periodic
